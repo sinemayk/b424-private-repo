@@ -17,3 +17,5 @@ https://aws.amazon.com/certification/certified-cloud-practitioner/?ch=sec&sec=rm
 
 Practice Exams | AWS Certified Solutions Architect Associate
 https://www.udemy.com/course/practice-exams-aws-certified-solutions-architect-associate/?couponCode=KEEPLEARNING
+
+https://www.examtopics.com/exams/amazon/aws-certified-solutions-architect-associate-saa-c03/view/ 
